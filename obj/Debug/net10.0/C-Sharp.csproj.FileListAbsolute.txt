@@ -1,0 +1,14 @@
+/Users/billy/studier/C-Sharp/bin/Debug/net10.0/C-Sharp
+/Users/billy/studier/C-Sharp/bin/Debug/net10.0/C-Sharp.deps.json
+/Users/billy/studier/C-Sharp/bin/Debug/net10.0/C-Sharp.runtimeconfig.json
+/Users/billy/studier/C-Sharp/bin/Debug/net10.0/C-Sharp.dll
+/Users/billy/studier/C-Sharp/bin/Debug/net10.0/C-Sharp.pdb
+/Users/billy/studier/C-Sharp/obj/Debug/net10.0/C-Sharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/billy/studier/C-Sharp/obj/Debug/net10.0/C-Sharp.AssemblyInfoInputs.cache
+/Users/billy/studier/C-Sharp/obj/Debug/net10.0/C-Sharp.AssemblyInfo.cs
+/Users/billy/studier/C-Sharp/obj/Debug/net10.0/C-Sharp.csproj.CoreCompileInputs.cache
+/Users/billy/studier/C-Sharp/obj/Debug/net10.0/C-Sharp.dll
+/Users/billy/studier/C-Sharp/obj/Debug/net10.0/refint/C-Sharp.dll
+/Users/billy/studier/C-Sharp/obj/Debug/net10.0/C-Sharp.pdb
+/Users/billy/studier/C-Sharp/obj/Debug/net10.0/C-Sharp.genruntimeconfig.cache
+/Users/billy/studier/C-Sharp/obj/Debug/net10.0/ref/C-Sharp.dll
